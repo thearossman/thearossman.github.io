@@ -57,17 +57,17 @@ Subin Cyriac Mathew, Kaiwei Fan, Chidambareswaran Raman, *Thea Rossman*, Shuomin
 
 ## Talks <a id="talks"></a>
 
-A Programming Model for Network Traffic Analysis
+A Programming Model for Network Traffic Analysis<br>
 *Stanford [Software Research Lunch](https://software-research-lunch.github.io), March 2026*
 
-Iris: Expressive Traffic Analysis for the Modern Internet
-  *Stanford [Security Lunch](https://securitylunch.stanford.edu), April 2026*
+Iris: Expressive Traffic Analysis for the Modern Internet<br>
+  *Stanford [Security Lunch](https://securitylunch.stanford.edu), April 2026*<br>
   *[NSDI](https://www.usenix.org/conference/nsdi26/presentation/rossman), May 2026*
 
-Compile-Time Techniques for Network Traffic Analysis
+Compile-Time Techniques for Network Traffic Analysis<br>
 *University of Virginia, [CS4740](https://changlousys.github.io/CS4740/fall25/about/): Cloud Computing, Guest Lecture, October 2026*
 
-In-Network Retransmissions for Encrypted Transport Protocols
-  *Virginia Tech [Systems, People, Infrastructure, and Networks](https://www.shaddih.com) Lab, October 2026*
-  *PANRG at [IETF 127](https://www.ietf.org/meeting/127/), November 2026*
+In-Network Retransmissions for Encrypted Transport Protocols<br>
+  *Virginia Tech [Systems, People, Infrastructure, and Networks](https://www.shaddih.com) Lab, October 2026*<br>
+  *PANRG at [IETF 127](https://www.ietf.org/meeting/127/), November 2026*<br>
   *[CoNEXT](https://conferences.sigcomm.org/co-next/2026/#!/program), December 2026*
