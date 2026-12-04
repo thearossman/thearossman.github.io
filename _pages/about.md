@@ -34,7 +34,7 @@ Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES) 2022<
 
 ## Projects
 
-I maintain [**Iris**](https://github.com/stanford-esrg/iris), an open-source framework for high-speed, expressive traffic analysis research based on our [NSDI 2026 paper](https://www.usenix.org/conference/nsdi26/presentation/rossman). I previously maintained [Retina](https://github.com/stanford-esrg/retina) (now deprecated).
+I maintain [**Iris**](https://github.com/stanford-esrg/iris), an open-source framework for high-speed, expressive traffic analysis research based on our [NSDI 2026 paper](https://www.usenix.org/conference/nsdi26/presentation/rossman). I previously maintained [Retina](https://github.com/stanford-esrg/retina) (now deprecated in favor of Iris).
 
 ## Teaching <a id="teaching"></a>
 
@@ -54,3 +54,20 @@ Section Leader (*Stanford University*):
 
 **\[Patent\] Health-aware overlay packet forwarding between tunnel endpoint (tep) groups**. Broadcom, Inc.<br>
 Subin Cyriac Mathew, Kaiwei Fan, Chidambareswaran Raman, *Thea Rossman*, Shuomin Liu<br>
+
+## Talks <a id="talks"></a>
+
+A Programming Model for Network Traffic Analysis
+*Stanford [Software Research Lunch](https://software-research-lunch.github.io), March 2026*
+
+Iris: Expressive Traffic Analysis for the Modern Internet
+  *Stanford [Security Lunch](https://securitylunch.stanford.edu), April 2026*
+  *[NSDI](https://www.usenix.org/conference/nsdi26/presentation/rossman), May 2026*
+
+Compile-Time Techniques for Network Traffic Analysis
+*University of Virginia, [CS4740](https://changlousys.github.io/CS4740/fall25/about/): Cloud Computing, Guest Lecture, October 2026*
+
+In-Network Retransmissions for Encrypted Transport Protocols
+  *Virginia Tech [Systems, People, Infrastructure, and Networks](https://www.shaddih.com) Lab, October 2026*
+  *PANRG at [IETF 127](https://www.ietf.org/meeting/127/), November 2026*
+  *[CoNEXT](https://conferences.sigcomm.org/co-next/2026/#!/program), December 2026*
