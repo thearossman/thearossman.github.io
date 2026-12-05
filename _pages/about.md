@@ -58,7 +58,7 @@ Subin Cyriac Mathew, Kaiwei Fan, Chidambareswaran Raman, *Thea Rossman*, Shuomin
 ## Talks <a id="talks"></a>
 
 In-Network Retransmissions for Encrypted Transport Protocols<br>
-  *[CoNEXT](https://conferences.sigcomm.org/co-next/2026/#!/program), December 2026*
+  *[CoNEXT](https://conferences.sigcomm.org/co-next/2026/#!/program), December 2026*<br>
   *PANRG at [IETF 127](https://www.ietf.org/meeting/127/), November 2026*<br>
   *Virginia Tech [Systems, People, Infrastructure, and Networks](https://www.shaddih.com) Lab, October 2026*<br>
 
