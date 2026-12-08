@@ -16,7 +16,7 @@ I am broadly interested in building practical systems that help operators, resea
 <small><sup>\*</sup>Indicates equal contribution</small>
 <small><sup>&dagger;</sup>Indicates mentee</small>
 
-[**In-Network Retransmissions for Encrypted Transport Protocols**](../files/sidekick-downloads.pdf) \[[GitHub](https://github.com/StanfordSNR/sidekick-downloads)]<br>
+[**In-Network Retransmissions for Encrypted Transport Protocols**](../files/sidekick-downloads.pdf) \[[GitHub](https://github.com/StanfordSNR/sidekick-downloads)] \[[Slides](../files/packrat-slides.pdf)]<br>
 Gina Yuan<sup>\*</sup>, *Thea Rossman*<sup>\*</sup>, Keith Winstein<br>
 Conference on Emerging Networking EXperiments and Technologies (CoNEXT) 2026 (*To Appear*)<br>
 
