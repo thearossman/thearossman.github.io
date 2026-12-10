@@ -66,7 +66,7 @@ Compile-Time Techniques for Network Traffic Analysis<br>
 *University of Virginia, [CS4740](https://changlousys.github.io/CS4740/fall25/about/): Cloud Computing, Guest Lecture, October 2026*
 
 Iris: Expressive Traffic Analysis for the Modern Internet<br>
-  *[NSDI](https://www.usenix.org/conference/nsdi26/presentation/rossman), May 2026*
+  *[NSDI](https://www.usenix.org/conference/nsdi26/presentation/rossman), May 2026*<br>
   *Stanford [Security Lunch](https://securitylunch.stanford.edu), April 2026*<br>
 
 A Programming Model for Network Traffic Analysis<br>
